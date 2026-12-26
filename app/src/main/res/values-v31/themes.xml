@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CFSStudio" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cfs_black</item>
+        <item name="android:statusBarColor">@color/cfs_black</item>
+        <item name="android:navigationBarColor">@color/cfs_black</item>
+        <item name="android:colorAccent">@color/cfs_blue</item>
+        <item name="android:windowSplashScreenBackground">@color/cfs_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>
